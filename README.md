@@ -1,8 +1,9 @@
-<p align="center">
-  <img src="assets/readme/infosecreadmelogo.png" alt="Infosec Wiki logo" width="500">
-</p>
-
-<h1 align="center">Infosec Wiki</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/infosec-wiki-logo-title-dark.svg">
+    <img src="assets/logo/infosec-wiki-logo-title-light.svg" alt="Infosec Wiki" width="480">
+  </picture>
+</h1>
 
 <p align="center">
   <strong>The holy bible of information security.</strong><br>
